@@ -1,0 +1,12 @@
+import '../entities/portfolio.dart';
+
+abstract class PortfolioRepository {
+  Future<Portfolio> getPortfolio();
+  Future<Portfolio> updatePortfolioBalance(double newBalance);
+  Future<List<Transaction>> getTransactionHistory();
+  Future<Transaction> addTransaction(Transaction transaction);
+  Future<List<Holding>> getHoldings();
+  Future<Holding> addHolding(Holding holding);
+  Future<Holding> updateHolding(Holding holding);
+  Future<void> removeHolding(String symbol);
+}
